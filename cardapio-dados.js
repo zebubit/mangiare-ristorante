@@ -189,7 +189,7 @@ window.MANGIARE_CARDAPIO = {
         { n: "Taça Mangiare", d: "Sorvete creme, creme de goiabada cascão e chantili de coco.", p: 36, entrega: false },
         { n: "Creme de Papaia", d: "", p: 33, entrega: false },
         { n: "Carajillo 43", d: "Café espresso com licor 43.", p: 69, entrega: false },
-        { n: "Café Expresso", d: "", p: 29, entrega: false },
+        { n: "Café Expresso", d: "", p: 9, entrega: false },
       ],
     },
     {
