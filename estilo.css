@@ -848,3 +848,8 @@ nav.scrolled{box-shadow:0 4px 40px rgba(0,0,0,.5);}
   .salao-acoes{flex-direction:column;}
   .salao-acoes .btn-primary,.salao-acoes .btn-ghost{width:100%;justify-content:center;}
 }
+
+/* Card em destaque (ex.: Reveillon): ocupa a linha inteira, cartaz ao lado do texto. */
+.promo-card.destaque{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,390px) 1fr;align-items:center;gap:1rem;padding:0 1.6rem;}
+.promo-card.destaque .promo-card-img{margin:1.6rem 0;}
+@media(max-width:900px){.promo-card.destaque{display:block;padding:0;}.promo-card.destaque .promo-card-img{margin:1.6rem auto .4rem;}}
